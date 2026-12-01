@@ -1,0 +1,51 @@
+OPEN INTEREST / Daily brief, format v2. Tuesday, 1 December 2026.
+
+LEAD: Anthropic publishes a quantum attack on the lattice problems behind post-quantum standards.
+
+Anthropic posted four papers on 30 November 2026 claiming a quasi-polynomial quantum algorithm for search Module-LWE, the hardness assumption under ML-KEM and ML-DSA. The authors say the attack is asymptotic and impractical at the parameter sizes those standards use. [https://github.com/anthropics/formal-math/tree/main/lattices]
+
+The repository states that an internal Claude research model discovered the results and that AI models wrote the Lean 4 formalization. [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md] It lists four papers, the first titled "Galactic quasi-polynomial quantum algorithms for integral and module lattices." [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md] The README counts 132 main statements checked by a proof comparator, plus 190 intermediate statements. [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md] It says the proofs assume no conjecture, because the cited results they rely on are formalized too. [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md]
+
+The headline theorem gives one quantum program that solves search Module-LWE for every fixed rank, large ring degrees and a wide band of moduli. Its running time grows with the eighth power of the rank. [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md] The README's own verdict is plain: "the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA." [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md]
+
+MLQ reports a CIRG estimate that even 2^1000 quantum operations would fall far below the attack's cost on the smallest standardized parameters. [https://mlq.ai/news/anthropics-quantum-lattice-attack-is-out-and-it-falls-far-short-of-ml-kem/] That figure comes from secondary reporting and was not checked against the papers.
+
+The stakes for crypto are structural. Ethereum researchers are already testing account migration to hash-based signatures for the Hegotá fork, partly to avoid lattice dependence. [https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304] Vitalik Buterin wrote on 1 December 2026 that efficient lattice-based FHE schemes such as BFV and CKKS "get hit," while plain LWE was untouched. [https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316]
+
+Whether the technique can be pushed toward practical sizes is unknown. No independent cryptographer had published a full review of the proofs at press time.
+
+NEWS:
+
+[NEWS] PeckShield counts $268 million lost to crypto-linked attacks in November 2026.
+Security firm PeckShield tallied 64 major incidents in November 2026, according to Coin Turk. [https://en.coin-turk.com/credit-mutuel-arkea-hacked-133-million-laundered-via-crypto-in-novembers-largest-theft] The total is about 49% above October's roughly $180 million, once the $6.3 billion Binance hack is excluded from October. [https://en.coin-turk.com/credit-mutuel-arkea-hacked-133-million-laundered-via-crypto-in-novembers-largest-theft] Nearly half of November's figure traces to one victim, a French bank rather than a crypto firm. [https://en.coin-turk.com/credit-mutuel-arkea-hacked-133-million-laundered-via-crypto-in-novembers-largest-theft]
+
+[NEWS] Crédit Mutuel Arkéa's $133 million theft ranks as November's largest.
+Investigator ZachXBT traced more than $133 million in suspicious withdrawals from the French bank, converted largely into ether and Monero. [https://en.coin-turk.com/credit-mutuel-arkea-hacked-133-million-laundered-via-crypto-in-novembers-largest-theft] Ledger Insights reported that the bank confirmed it was the target and said some of the funds had been blocked. [https://ledgerinsights.com/credit-mutuel-arkea-confirms-it-was-the-target-of-suspected-133m-crypto-theft/] PeckShield ranks it the sixth-largest crypto-related theft of 2026, per Coin Turk. [https://en.coin-turk.com/credit-mutuel-arkea-hacked-133-million-laundered-via-crypto-in-novembers-largest-theft]
+
+[NEWS] Krystal pledges full refunds after a $310,000 drain of automation positions.
+Crypto Times reported on 1 December 2026 that an attacker took about $310,000 from Krystal's Ethereum automation positions. [https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/] The report says the breach ran through a compromised backend service on 21 November 2026, not the smart contracts. [https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/] Krystal said it would repay affected users from its own resources, according to the same report. [https://www.cryptotimes.io/2026/12/01/krystal-hack-attacker-drains-310k-from-ethereum-automation-positions-full-refund-pledged/]
+
+TECH:
+
+[TECH] Ethrex engineers compare four ways to put post-quantum signatures into Ethereum.
+Ivan Litteri published on 27 November 2026 a comparison of four designs for enshrining leanSPHINCS, a hash-based signature scheme, in the Hegotá fork. [https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304] The team built each design on the same ethrex client baseline, with and without builder-side aggregation. [https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304] Litteri reports that an inline proof-frame option had the smallest code footprint, contrary to the team's own expectations. [https://ethresear.ch/t/paths-to-post-quantum-execution-in-hegota-an-experimental-comparison/26304]
+
+[TECH] Two cryptographers ask whether SNARK aggregation weakens Ethereum's planned signatures.
+Benedikt Wagner and Eylon Yogev wrote on 30 November 2026 that the proven security of hash-based signatures may not carry over once SNARKs aggregate them. [https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314] The gap comes from two sources: a forged SNARK, and the running time of the proof's knowledge extractor. [https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314] The authors set out arguments for and against counting that loss when choosing parameters. [https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314]
+
+CULTURE:
+
+[CULTURE] Vitalik Buterin argues AI makes inventing new cryptographic assumptions viable.
+Buterin wrote on 1 December 2026 that the lattice results show "we desperately need alternative programmable-cryptography-friendly primitives." [https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316] He argues that AI can now "speedrun much of a cryptanalysis pipeline," shortening the decades it takes to trust an assumption. [https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316] His preferred path hides computation inside very large mathematical objects, building on local mixing and tensor-product obfuscation. [https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316]
+
+[CULTURE] Headlines split on whether the lattice attack is a warning or a non-event.
+TokenPost framed the release as raising questions about structured lattice security. [https://www.tokenpost.com/news/technology/65614] MLQ framed the same release as falling "far short of ML-KEM." [https://mlq.ai/news/anthropics-quantum-lattice-attack-is-out-and-it-falls-far-short-of-ml-kem/] Both readings fit the README, which claims a real asymptotic break and disclaims practical impact. [https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md]
+
+READING LIST:
+[https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf] The primary paper behind today's lead, for readers who want the theorem rather than the headline.
+[https://eprint.iacr.org/2018/756] The 2018 tensor-product obfuscation paper Buterin names as a model for post-lattice primitives.
+[https://ethresear.ch/t/stealth-addresses-after-secp256k1-falls-payer-clawback-signature-derived-keys-and-a-recovery-statement-for-erc-8441-outputs/26305] A careful account of which stealth-address outputs a quantum adversary could steal, and how wallets can close two holes.
+[https://ethresear.ch/t/unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged/26313] A prediction-market design that claims to need no liquidity providers, worth reading sceptically.
+
+METHOD:
+This edition swept the ethresear.ch latest feed, the Anthropic formal-math repository, and web searches for exploits, enforcement and exchange events from 29 November to 1 December 2026, about 48 hours. The archive's three most recent editions (28, 29 and 30 November 2026) were checked, and none of their voices or outlets is cited, with one disclosed overlap of hosting platforms: the 29 November edition cited ethresear.ch and github.com posts by other authors, and today's citations there are new authors and new posts, treated as hosts rather than outlets. No article cited in any published edition is cited again. All three NEWS items rest on named secondary reporting (Coin Turk relaying PeckShield and ZachXBT, Ledger Insights, Crypto Times); no primary PeckShield report, ZachXBT post or Krystal statement could be opened, and Crypto Times blocked direct retrieval, so its claims rest on search-indexed text. The Arkéa theft itself dates from early November 2026; the news today is PeckShield's monthly ranking. The 2^1000 cost figure in the LEAD rests on secondary reporting. Cut for failed verification: a report that NIST had commented on the Anthropic papers, a $40 million versus $49 million figure for a Mercado Bitcoin exploit that sources dispute, and a French report of Arkéa losses up to $1 billion.
