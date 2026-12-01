@@ -1,0 +1,14 @@
+WINNER: drafts/a.md wins for its primary-sourced exchange-opening event, specific USDT tax consequence, unused masthead voices and explicit disclosure of the materially updated index proposal.
+
+RANKING:
+2. drafts/b.md: A credible exchange-opening lead and broader enforcement coverage, but its TECH and CULTURE selections draw less consistently from the required roster, and its lead misses the directly documented USDT tax consequence.
+3. drafts/c.md: The research-dominated lead loses to a consequential exchange opening; two NEWS slots duplicate the same older theft, secondary-source attribution is inconsistent, and the reading list largely abandons the roster.
+
+ADVERSARIAL REVIEW:
+Reviewed A against the house guide, all 16 published editions and 11 linked rehearsals. The launch announcement and clearing circular support the lead, including 22% VAT added to transaction value, separate reporting and possible revision. The circular was recovered from the same official file using a download query after the original path returned HTTP 403. The live Ethereum receipt confirms success at the cited contract; storage at that block matches the reported merged root. The draft correctly distinguishes proof of merging seeded roots from independent verification of historical blocks. Primary notices and open mirrors support the remaining stories. The 30 November deployment materially updates the thread cited in edition 011, and METHOD identifies that exception. The other selected roster voices and reading articles do not recur in the inspected archive. A's event lead also differs from every inspected prior lead.
+
+CHECKS:
+The local validator passed: 949 whitespace-delimited words including URLs; 203 lead-body words excluding URLs; two-sentence deck; all six required headers in order; exactly three NEWS, two TECH and two CULTURE items; three reading entries; three or four sentences per short story; zero em dashes; no explicitly listed banned terms or relative dates; and byte identity with exactly drafts/a.md. All three input drafts remain unchanged. No build applies to these plain-text artifacts.
+
+LIMITATIONS:
+Security fixes, repayment pledges and product capabilities remain attributed accounts. Historical leaf roots were not independently recomputed, and the drafting agents' claimed full-roster sweep cannot be reconstructed from the supplied drafts. The displayed style guide abbreviates its banned-word list with “+ 14 more”; the lexical check covers its explicitly named terms. The winner is preserved unchanged under SELECT, do not merge.
